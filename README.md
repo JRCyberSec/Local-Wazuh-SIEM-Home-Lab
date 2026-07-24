@@ -71,8 +71,8 @@ For the complete deployment log, troubleshooting details, and command references
 
 ##  Connect
 
-- **LinkedIn:** [Your Profile](https://linkedin.com/in/yourprofile)
-- **GitHub:** [Your GitHub](https://github.com/yourusername)
+- **LinkedIn:** [My Linkedin](https://www.linkedin.com/in/jacob-h-romero/)
+- **GitHub:** [My GitHub](https://github.com/JRCyberSec)
 
 ---
 
